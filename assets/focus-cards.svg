@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191d27"/>
+      <stop offset="100%" stop-color="#13161e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Minecraft -->
+  <g>
+    <rect x="1" y="6" width="282" height="136" rx="14" fill="url(#cbg)" stroke="#262b36" stroke-width="1.2"/>
+    <rect x="22" y="24" width="38" height="38" rx="10" fill="#2ea043" fill-opacity="0.16" stroke="#2ea043" stroke-opacity="0.45"/>
+    <!-- Cube icon -->
+    <path d="M41 32 L51 37.5 L51 48.5 L41 54 L31 48.5 L31 37.5 Z" stroke="#56d364" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <path d="M31 37.5 L41 43 L51 37.5 M41 43 L41 54" stroke="#56d364" stroke-width="1.6" stroke-linejoin="round"/>
+    <text x="22" y="88" fill="#e6e8ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">Minecraft</text>
+    <text x="22" y="110" fill="#949ba8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">Плагины и моды, Paper / Folia</text>
+    <text x="22" y="128" fill="#56d364" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Java · Kotlin · SQLite · MySQL</text>
+  </g>
+
+  <!-- Card 2: Games & Android -->
+  <g>
+    <rect x="306" y="6" width="282" height="136" rx="14" fill="url(#cbg)" stroke="#262b36" stroke-width="1.2"/>
+    <rect x="327" y="24" width="38" height="38" rx="10" fill="#7c5cff" fill-opacity="0.16" stroke="#7c5cff" stroke-opacity="0.45"/>
+    <!-- Gamepad / mobile icon -->
+    <rect x="336" y="36" width="20" height="14" rx="5" stroke="#a78bfa" stroke-width="1.8" fill="none"/>
+    <path d="M341 43 H345 M343 41 V45" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="351" cy="42" r="1.2" fill="#a78bfa"/>
+    <circle cx="348.5" cy="44.5" r="1.2" fill="#a78bfa"/>
+    <text x="327" y="88" fill="#e6e8ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">Игры и Android</text>
+    <text x="327" y="110" fill="#949ba8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">2D-проекты и мобильные аппы</text>
+    <text x="327" y="128" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Unity · C# · Kotlin · Android</text>
+  </g>
+
+  <!-- Card 3: Web -->
+  <g>
+    <rect x="611" y="6" width="282" height="136" rx="14" fill="url(#cbg)" stroke="#262b36" stroke-width="1.2"/>
+    <rect x="632" y="24" width="38" height="38" rx="10" fill="#4f8cff" fill-opacity="0.16" stroke="#4f8cff" stroke-opacity="0.45"/>
+    <!-- Code brackets icon -->
+    <path d="M645 38 L639.5 43 L645 48 M657 38 L662.5 43 L657 48 M652.5 36.5 L649.5 49.5" stroke="#79b8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="632" y="88" fill="#e6e8ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">Web</text>
+    <text x="632" y="110" fill="#949ba8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">Лендинги, хабы и веб-эксперименты</text>
+    <text x="632" y="128" fill="#79b8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">HTML · CSS · JavaScript</text>
+  </g>
+
+  <!-- Card 4: Backend & Scripts -->
+  <g>
+    <rect x="916" y="6" width="283" height="136" rx="14" fill="url(#cbg)" stroke="#262b36" stroke-width="1.2"/>
+    <rect x="937" y="24" width="38" height="38" rx="10" fill="#d29922" fill-opacity="0.16" stroke="#d29922" stroke-opacity="0.45"/>
+    <!-- Terminal icon -->
+    <path d="M947 38 L953 43 L947 48 M956 48 H965" stroke="#e3b341" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="937" y="88" fill="#e6e8ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">Backend и боты</text>
+    <text x="937" y="110" fill="#949ba8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5">Discord-боты, API и автоматизация</text>
+    <text x="937" y="128" fill="#e3b341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Python · FastAPI · Linux · Termux</text>
+  </g>
+</svg>
